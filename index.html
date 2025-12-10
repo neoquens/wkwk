@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Amaaa</title>
+<style>
+    body {
+        background: cyan;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 80px;
+        overflow: hidden;
+    }
+
+    /* Teks bergerak */
+    .judul {
+        font-size: 32px;
+        font-weight: bold;
+        animation: naikTurun 2s infinite ease-in-out;
+    }
+
+    @keyframes naikTurun {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-25px); }
+        100% { transform: translateY(0); }
+    }
+
+    /* Emote surat */
+    .surat {
+        font-size: 60px;
+        cursor: pointer;
+        margin-top: 20px;
+        transition: transform 0.2s;
+    }
+    .surat:active {
+        transform: scale(1.3);
+    }
+
+    /* Foto muncul */
+    #foto {
+        display: none;
+        margin-top: 30px;
+        width: 250px;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    }
+</style>
+</head>
+<body>
+
+    <div class="judul">for amaaa ,oiyaa klik ituu surat nya hwhwhw ✉️</div>
+
+    <!-- Tombol surat -->
+    <div class="surat" onclick="tampilFoto()">✉️</div>
+
+    <!-- Foto muncul di sini -->
+    <img id="foto" src="ama.png" alt="foto">
+
+<script>
+function tampilFoto() {
+    document.getElementById("foto").style.display = "block";
+}
+</script>
+
+</body>
+</html>
